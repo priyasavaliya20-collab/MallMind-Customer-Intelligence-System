@@ -1,6 +1,6 @@
 
 
-# 🛍️ MallMind – Customer Intelligence System — Unsupervised Learning
+# 🛍️ MallMind – Customer Intelligence System 
 
 
 
