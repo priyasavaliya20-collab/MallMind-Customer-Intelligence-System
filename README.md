@@ -66,6 +66,7 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 ## 🧬 Step 1: Dataset Loading & Exploratory Data Analysis
 
 
+<img width="1600" height="600" alt="pic " src="https://github.com/user-attachments/assets/b33a2194-6d84-48df-93a7-8402ba464037" />
 
 
 
@@ -109,6 +110,13 @@ df['Gender'] = LabelEncoder().fit_transform(df['Gender'])   # Female = 0, Male =
 ---
 
 ## 🔧 Step 2: Feature Scaling & Feature Selection
+
+
+
+
+
+
+
 
 ### 2.1 Scale Features
 
