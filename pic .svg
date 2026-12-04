@@ -1,26 +1,26 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="650" viewBox="0 0 1600 650">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#080D20"/>
+    <stop stop-color="#090E22"/>
     <stop offset=".55" stop-color="#191A3C"/>
-    <stop offset="1" stop-color="#101D35"/>
+    <stop offset="1" stop-color="#101E36"/>
   </linearGradient>
   <linearGradient id="purple">
-    <stop stop-color="#C5A0FF"/>
-    <stop offset="1" stop-color="#7747E5"/>
+    <stop stop-color="#B58AFF"/>
+    <stop offset="1" stop-color="#7043D9"/>
   </linearGradient>
   <linearGradient id="cyan">
-    <stop stop-color="#5CEBF0"/>
-    <stop offset="1" stop-color="#378DFF"/>
+    <stop stop-color="#54E9E9"/>
+    <stop offset="1" stop-color="#398BFF"/>
   </linearGradient>
-  <linearGradient id="red">
-    <stop stop-color="#FF8D9D"/>
-    <stop offset="1" stop-color="#E84C69"/>
+  <linearGradient id="gold">
+    <stop stop-color="#FFE39B"/>
+    <stop offset="1" stop-color="#EFA443"/>
   </linearGradient>
   <filter id="glow">
-    <feGaussianBlur stdDeviation="5" result="blur"/>
-    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
   <filter id="soft">
     <feGaussianBlur stdDeviation="12"/>
@@ -28,230 +28,213 @@
 </defs>
 
 <!-- BACKGROUND -->
-<rect width="1600" height="600" rx="22" fill="url(#bg)"/>
-<circle cx="850" cy="260" r="260" fill="#8051E9" opacity=".06"/>
-<circle cx="1300" cy="250" r="240" fill="#32DCEB" opacity=".04"/>
+<rect width="1600" height="650" rx="22" fill="url(#bg)"/>
+<circle cx="800" cy="300" r="340" fill="#8759E9" opacity=".045"/>
+<circle cx="1450" cy="150" r="200" fill="#3ADDE9" opacity=".04"/>
 
-<g fill="#A88AFF" opacity=".7">
-  <circle cx="60" cy="75" r="3"/>
-  <circle cx="380" cy="55" r="2"/>
-  <circle cx="950" cy="65" r="3"/>
-  <circle cx="1500" cy="100" r="3"/>
-  <circle cx="1450" cy="490" r="2"/>
+<g fill="#9E8AFF" opacity=".65">
+  <circle cx="65" cy="75" r="3"/>
+  <circle cx="480" cy="55" r="2"/>
+  <circle cx="900" cy="70" r="3"/>
+  <circle cx="1510" cy="90" r="3"/>
+  <circle cx="1460" cy="580" r="2"/>
 </g>
 
-<!-- LEFT TITLE -->
-<g transform="translate(75 105)">
-  <rect width="205" height="36" rx="18" fill="#292650" stroke="#8563D9"/>
-  <circle cx="19" cy="18" r="5" fill="#58E6DA"/>
-  <text x="34" y="23" fill="#D0BDFF" font-family="Arial" font-size="13" letter-spacing="2" font-weight="bold">STEP 05 • MACHINE LEARNING</text>
+<!-- HEADER -->
+<g transform="translate(75 48)">
+  <rect width="205" height="32" rx="16" fill="#292650" stroke="#795BCB"/>
+  <circle cx="17" cy="16" r="4" fill="#4CE8D6"/>
+  <text x="31" y="21" font-family="Arial" font-size="12" fill="#CEBDFF" letter-spacing="1.5">STEP 06 • MACHINE LEARNING</text>
 
-  <text x="0" y="125" fill="#FFFFFF" font-family="Arial" font-size="75" font-weight="bold" letter-spacing="-3">DBSCAN</text>
-
-  <rect x="3" y="145" width="90" height="5" rx="3" fill="url(#cyan)"/>
-
-  <text x="3" y="192" fill="#C7B1FF" font-family="Arial" font-size="25" font-weight="bold">Density-Based</text>
-  <text x="3" y="224" fill="#FFFFFF" font-family="Arial" font-size="25" font-weight="bold">Clustering</text>
-
-  <text x="3" y="272" fill="#AAB6D4" font-family="Arial" font-size="16">Discover clusters using data density.</text>
-  <text x="3" y="298" fill="#AAB6D4" font-family="Arial" font-size="16">Identify noise and unusual data points.</text>
-
-  <!-- FEATURE TAGS -->
-  <g transform="translate(0 340)" font-family="Arial" font-size="13" font-weight="bold">
-    <rect width="85" height="34" rx="8" fill="#302650" stroke="#986DEB"/>
-    <text x="42" y="22" text-anchor="middle" fill="#D6BEFF">CORE</text>
-    <rect x="97" width="95" height="34" rx="8" fill="#153A4A" stroke="#39BBD2"/>
-    <text x="144" y="22" text-anchor="middle" fill="#8BEAF3">BORDER</text>
-    <rect x="204" width="90" height="34" rx="8" fill="#492432" stroke="#E96B83"/>
-    <text x="249" y="22" text-anchor="middle" fill="#FF9AAA">NOISE</text>
-  </g>
+  <text x="0" y="96" font-family="Arial" font-size="48" font-weight="bold" fill="#FFFFFF">
+    Algorithm <tspan fill="#B18AFF">Comparison</tspan>
+  </text>
+  <text x="2" y="125" font-family="Arial" font-size="16" fill="#A9B6D7">
+    Comparing three unsupervised clustering algorithms
+  </text>
 </g>
 
-<!-- CENTER CLUSTER VISUALIZATION -->
-<g transform="translate(415 75)">
-  <rect width="555" height="440" rx="20" fill="#171F40" stroke="#485584" stroke-width="1.5"/>
-
-  <text x="25" y="37" fill="#FFFFFF" font-family="Arial" font-size="18" font-weight="bold">DBSCAN CLUSTER FORMATION</text>
-  <text x="25" y="61" fill="#9BAACB" font-family="Arial" font-size="12">Density-based grouping of data points</text>
-
-  <!-- GRID -->
-  <g stroke="#7583B5" stroke-width="1" opacity=".12">
-    <path d="M30 100 H525 M30 160 H525 M30 220 H525 M30 280 H525 M30 340 H525 M30 400 H525"/>
-    <path d="M70 85 V400 M130 85 V400 M190 85 V400 M250 85 V400 M310 85 V400 M370 85 V400 M430 85 V400 M490 85 V400"/>
-  </g>
-
-  <!-- CLUSTER 1 BOUNDARY -->
-  <ellipse cx="165" cy="200" rx="100" ry="82" fill="#9A6CFF" opacity=".07" stroke="#A67AFF" stroke-width="2" stroke-dasharray="7 6">
-    <animate attributeName="rx" values="96;105;96" dur="4s" repeatCount="indefinite"/>
-  </ellipse>
-
-  <!-- CLUSTER 2 BOUNDARY -->
-  <ellipse cx="365" cy="285" rx="95" ry="80" fill="#3DDDE9" opacity=".07" stroke="#48DCE8" stroke-width="2" stroke-dasharray="7 6">
-    <animate attributeName="ry" values="76;84;76" dur="4.5s" repeatCount="indefinite"/>
-  </ellipse>
-
-  <!-- EPSILON CIRCLE -->
-  <circle cx="157" cy="198" r="49" fill="#A87BFF" fill-opacity=".08" stroke="#C3A2FF" stroke-width="2.5" stroke-dasharray="6 5">
-    <animate attributeName="r" values="44;51;44" dur="3s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- EPSILON LABEL -->
-  <path d="M158 143 L205 105" fill="none" stroke="#D0B5FF" stroke-width="1.5"/>
-  <rect x="190" y="86" width="104" height="28" rx="7" fill="#34285D" stroke="#9E7CEB"/>
-  <text x="242" y="105" fill="#E0CFFF" font-family="Arial" font-size="13" text-anchor="middle">ε Radius</text>
-
-  <!-- CLUSTER 1 CORE POINTS -->
-  <g fill="#B48AFF" stroke="#E0C8FF" stroke-width="1.2" filter="url(#glow)">
-    <circle cx="115" cy="166" r="7"/>
-    <circle cx="145" cy="147" r="7"/>
-    <circle cx="177" cy="164" r="7"/>
-    <circle cx="193" cy="193" r="7"/>
-    <circle cx="163" cy="219" r="7"/>
-    <circle cx="126" cy="223" r="7"/>
-    <circle cx="94" cy="201" r="7"/>
-    <circle cx="150" cy="190" r="8"/>
-  </g>
-
-  <!-- BORDER POINTS -->
-  <g fill="#4CDCEB" stroke="#C4FAFF" stroke-width="1.3">
-    <circle cx="76" cy="145" r="6"/>
-    <circle cx="214" cy="165" r="6"/>
-    <circle cx="208" cy="231" r="6"/>
-    <circle cx="109" cy="254" r="6"/>
-    <circle cx="240" cy="209" r="6"/>
-  </g>
-
-  <!-- SECOND CLUSTER CORE POINTS -->
-  <g fill="#4CDCEB" stroke="#C5FBFF" stroke-width="1.2" filter="url(#glow)">
-    <circle cx="322" cy="263" r="7"/>
-    <circle cx="350" cy="244" r="7"/>
-    <circle cx="380" cy="256" r="7"/>
-    <circle cx="397" cy="282" r="7"/>
-    <circle cx="368" cy="303" r="7"/>
-    <circle cx="336" cy="310" r="7"/>
-    <circle cx="310" cy="292" r="7"/>
-    <circle cx="358" cy="280" r="8"/>
-  </g>
-
-  <!-- SECOND CLUSTER BORDER POINTS -->
-  <g fill="#A77BFF" stroke="#E0CCFF" stroke-width="1.3">
-    <circle cx="293" cy="239" r="6"/>
-    <circle cx="417" cy="250" r="6"/>
-    <circle cx="430" cy="298" r="6"/>
-    <circle cx="330" cy="337" r="6"/>
-  </g>
-
-  <!-- NOISE POINTS -->
-  <g fill="#F36A83" stroke="#FFD2D9" stroke-width="1.3">
-    <circle cx="485" cy="133" r="7"/>
-    <circle cx="465" cy="360" r="7"/>
-    <circle cx="78" cy="350" r="7"/>
-    <circle cx="270" cy="380" r="7"/>
-    <circle cx="500" cy="210" r="7"/>
-  </g>
-
-  <!-- ANIMATED NOISE PULSE -->
-  <circle cx="485" cy="133" r="13" fill="none" stroke="#FF718A" stroke-width="2">
-    <animate attributeName="r" values="9;19;9" dur="2s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values=".9;0;.9" dur="2s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- ANIMATED SCANNING LINE -->
-  <path d="M30 0 V400" stroke="#4BE4EC" stroke-width="2" opacity=".8">
-    <animate attributeName="d" values="M30 0 V400;M525 0 V400;M30 0 V400" dur="7s" repeatCount="indefinite"/>
-  </path>
-
-  <!-- POINT LEGEND -->
-  <g transform="translate(28 413)" font-family="Arial" font-size="11" fill="#C6D0E8">
-    <circle cx="5" cy="0" r="5" fill="#B48AFF"/>
-    <text x="15" y="4">Core Point</text>
-    <circle cx="110" cy="0" r="5" fill="#4CDCEB"/>
-    <text x="120" y="4">Border Point</text>
-    <circle cx="230" cy="0" r="5" fill="#F36A83"/>
-    <text x="240" y="4">Noise Point</text>
-  </g>
+<!-- TOP OBJECTIVE -->
+<g transform="translate(1110 52)">
+  <rect width="415" height="100" rx="15" fill="#202746" stroke="#4E5989"/>
+  <circle cx="39" cy="40" r="20" fill="#3D326A"/>
+  <path d="M29 40 L36 47 L50 30" fill="none" stroke="#C4A5FF" stroke-width="3" stroke-linecap="round"/>
+  <text x="72" y="31" fill="#C8B6FF" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="1">COMPARISON OBJECTIVE</text>
+  <text x="72" y="53" fill="#FFFFFF" font-family="Arial" font-size="14">Evaluate clustering quality,</text>
+  <text x="72" y="74" fill="#FFFFFF" font-family="Arial" font-size="14">cluster shapes and noise handling.</text>
 </g>
 
-<!-- RIGHT EXPLANATION PANEL -->
-<g transform="translate(1000 75)">
-  <rect width="525" height="440" rx="20" fill="#171E3D" stroke="#475584" stroke-width="1.5"/>
+<!-- CONNECTOR LINE -->
+<path d="M800 180 V195 M285 195 H1315 M285 195 V215 M800 195 V215 M1315 195 V215"
+      fill="none" stroke="#59659A" stroke-width="1.5" stroke-dasharray="5 5" opacity=".7"/>
 
-  <rect x="1" y="1" width="523" height="54" rx="18" fill="#252B50"/>
-  <text x="24" y="34" fill="#FFFFFF" font-family="Arial" font-size="18" font-weight="bold">HOW DBSCAN WORKS</text>
+<!-- KMEANS CARD -->
+<g transform="translate(65 215)">
+  <rect width="475" height="335" rx="18" fill="#1D2142" stroke="#9369E8" stroke-width="1.5"/>
+  <rect width="475" height="58" rx="18" fill="#302652"/>
+  <path d="M0 58 H475" stroke="#7453B7"/>
+  <circle cx="29" cy="29" r="13" fill="#9D72F1"/>
+  <text x="29" y="34" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="14" font-weight="bold">1</text>
+  <text x="53" y="35" fill="#FFFFFF" font-family="Arial" font-size="21" font-weight="bold">K-Means</text>
+  <text x="397" y="34" fill="#C9B1FF" font-family="Arial" font-size="11">CENTROID</text>
 
-  <!-- EPSILON -->
-  <g transform="translate(22 78)">
-    <rect width="480" height="86" rx="12" fill="#302650" stroke="#8968D4"/>
-    <circle cx="44" cy="43" r="25" fill="#A77BFF" opacity=".18" stroke="#C7A8FF" stroke-width="1.5"/>
-    <circle cx="44" cy="43" r="4" fill="#E5D5FF"/>
-    <circle cx="31" cy="32" r="3" fill="#C5A4FF"/>
-    <circle cx="57" cy="35" r="3" fill="#C5A4FF"/>
-    <circle cx="48" cy="58" r="3" fill="#C5A4FF"/>
-    <text x="88" y="32" fill="#D7C2FF" font-size="16" font-family="Arial" font-weight="bold">EPSILON (ε)</text>
-    <text x="88" y="56" fill="#D5D8EB" font-size="13" font-family="Arial">Defines the neighbourhood radius</text>
-    <text x="88" y="73" fill="#AEB8D5" font-size="11" font-family="Arial">How far to search for nearby points</text>
+  <!-- CLUSTER VISUAL -->
+  <rect x="17" y="73" width="210" height="132" rx="11" fill="#141C38" stroke="#454D79"/>
+  <g fill="none" stroke="#A77BFF" stroke-dasharray="4 4" opacity=".45">
+    <circle cx="76" cy="130" r="40"/>
+    <circle cx="173" cy="130" r="40"/>
+  </g>
+  <g fill="#B38BFF">
+    <circle cx="57" cy="119" r="4"/><circle cx="69" cy="143" r="4"/>
+    <circle cx="84" cy="110" r="4"/><circle cx="92" cy="134" r="4"/>
+    <circle cx="65" cy="151" r="4"/><circle cx="83" cy="150" r="4"/>
+  </g>
+  <g fill="#4DDFE9">
+    <circle cx="153" cy="120" r="4"/><circle cx="171" cy="143" r="4"/>
+    <circle cx="184" cy="112" r="4"/><circle cx="194" cy="135" r="4"/>
+    <circle cx="158" cy="151" r="4"/><circle cx="178" cy="151" r="4"/>
+  </g>
+  <g filter="url(#glow)">
+    <path d="M76 120 L76 140 M66 130 H86" stroke="#FFFFFF" stroke-width="2.5"/>
+    <path d="M173 120 L173 140 M163 130 H183" stroke="#FFFFFF" stroke-width="2.5"/>
+  </g>
+  <g fill="#AAB8D8" font-family="Arial" font-size="10">
+    <text x="19" y="220">CENTROID-BASED GROUPING</text>
   </g>
 
-  <!-- MINPTS -->
-  <g transform="translate(22 177)">
-    <rect width="480" height="86" rx="12" fill="#153B4A" stroke="#3996AE"/>
-    <g fill="#51DDE8">
-      <circle cx="30" cy="31" r="5"/>
-      <circle cx="48" cy="29" r="5"/>
-      <circle cx="66" cy="31" r="5"/>
-      <circle cx="39" cy="49" r="5"/>
-      <circle cx="57" cy="49" r="5"/>
-    </g>
-    <text x="88" y="32" fill="#9CECF3" font-size="16" font-family="Arial" font-weight="bold">MINPTS</text>
-    <text x="88" y="56" fill="#D5D8EB" font-size="13" font-family="Arial">Minimum neighbours required</text>
-    <text x="88" y="73" fill="#AEB8D5" font-size="11" font-family="Arial">Helps identify a Core Point</text>
-  </g>
+  <text x="245" y="91" fill="#CBB7FF" font-family="Arial" font-size="13" font-weight="bold">OBJECTIVE</text>
+  <text x="245" y="112" fill="#E3E7FA" font-family="Arial" font-size="12">Minimize distance</text>
+  <text x="245" y="129" fill="#E3E7FA" font-family="Arial" font-size="12">within each cluster.</text>
+  <text x="245" y="161" fill="#CBB7FF" font-family="Arial" font-size="13" font-weight="bold">STRENGTH</text>
+  <text x="245" y="182" fill="#E3E7FA" font-family="Arial" font-size="12">Simple and fast</text>
+  <text x="245" y="199" fill="#E3E7FA" font-family="Arial" font-size="12">for compact groups.</text>
 
-  <!-- CORE / BORDER / NOISE -->
-  <g transform="translate(22 277)">
-    <rect width="480" height="140" rx="12" fill="#202746" stroke="#485781"/>
-    <text x="17" y="27" fill="#FFFFFF" font-family="Arial" font-size="14" font-weight="bold">POINT CLASSIFICATION</text>
+  <path d="M17 235 H458" stroke="#454D79"/>
+  <text x="20" y="260" fill="#BDA5FF" font-family="Arial" font-size="12" font-weight="bold">LIMITATION</text>
+  <text x="20" y="282" fill="#D7DDF0" font-family="Arial" font-size="13">Requires K and is sensitive to outliers.</text>
+  <rect x="20" y="300" width="435" height="23" rx="7" fill="#302652"/>
+  <text x="237" y="316" text-anchor="middle" fill="#D3BCFF" font-family="Arial" font-size="11">BEST FOR: COMPACT, SPHERICAL CLUSTERS</text>
 
-    <circle cx="31" cy="57" r="7" fill="#B48AFF"/>
-    <text x="50" y="62" fill="#D8C8FF" font-family="Arial" font-size="13" font-weight="bold">CORE POINT</text>
-    <text x="180" y="62" fill="#AEBBD6" font-family="Arial" font-size="12">Enough nearby points</text>
-
-    <circle cx="31" cy="88" r="7" fill="#4CDCEB"/>
-    <text x="50" y="93" fill="#9BEAF0" font-family="Arial" font-size="13" font-weight="bold">BORDER POINT</text>
-    <text x="180" y="93" fill="#AEBBD6" font-family="Arial" font-size="12">Near a core point</text>
-
-    <circle cx="31" cy="119" r="7" fill="#F36A83"/>
-    <text x="50" y="124" fill="#FF9AAA" font-family="Arial" font-size="13" font-weight="bold">NOISE POINT</text>
-    <text x="180" y="124" fill="#AEBBD6" font-family="Arial" font-size="12">Not assigned to a cluster</text>
-  </g>
-</g>
-
-<!-- DATA CONNECTIONS -->
-<g fill="none" stroke="#8C75E8" stroke-width="1.5" stroke-dasharray="5 6" opacity=".5">
-  <path d="M950 225 Q980 210 1000 220"/>
-  <path d="M950 350 Q980 360 1000 350"/>
-</g>
-<g fill="#58E5EC" filter="url(#glow)">
-  <circle r="4">
-    <animateMotion dur="2.8s" repeatCount="indefinite" path="M950 225 Q980 210 1000 220"/>
-  </circle>
-  <circle r="4">
-    <animateMotion dur="3.2s" repeatCount="indefinite" path="M950 350 Q980 360 1000 350"/>
+  <!-- animated centroid -->
+  <circle cx="76" cy="130" r="8" fill="none" stroke="#FFFFFF" opacity=".8">
+    <animate attributeName="r" values="8;15;8" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".8;0;.8" dur="2.2s" repeatCount="indefinite"/>
   </circle>
 </g>
 
-<!-- FOOTER -->
-<path d="M70 540 H1530" stroke="#46517B"/>
-<g fill="#AAB6D5" font-family="Arial" font-size="13" letter-spacing="1.5">
-  <text x="80" y="570">DENSITY-BASED CLUSTERING</text>
-  <circle cx="355" cy="565" r="3" fill="#A77BFF"/>
-  <text x="375" y="570">NEIGHBOURHOOD DETECTION</text>
-  <circle cx="685" cy="565" r="3" fill="#4CDCEB"/>
-  <text x="705" y="570">NOISE DETECTION</text>
+<!-- HIERARCHICAL CARD -->
+<g transform="translate(562 215)">
+  <rect width="475" height="335" rx="18" fill="#172940" stroke="#39BBD4" stroke-width="1.5"/>
+  <rect width="475" height="58" rx="18" fill="#17394B"/>
+  <path d="M0 58 H475" stroke="#328AA7"/>
+  <circle cx="29" cy="29" r="13" fill="#3DC9DA"/>
+  <text x="29" y="34" text-anchor="middle" fill="#0D2036" font-family="Arial" font-size="14" font-weight="bold">2</text>
+  <text x="53" y="35" fill="#FFFFFF" font-family="Arial" font-size="21" font-weight="bold">Hierarchical</text>
+  <text x="383" y="34" fill="#83E9F2" font-family="Arial" font-size="11">DENDROGRAM</text>
+
+  <!-- DENDROGRAM -->
+  <rect x="17" y="73" width="210" height="132" rx="11" fill="#121F37" stroke="#365C78"/>
+  <g fill="none" stroke="#4DDBE9" stroke-width="2.5" stroke-linecap="round">
+    <path d="M46 177 V152 H82 V177"/>
+    <path d="M64 152 V119 H123 V152"/>
+    <path d="M104 152 V177"/>
+    <path d="M123 119 V94 H173 V119"/>
+    <path d="M148 119 V152"/>
+    <path d="M173 94 V119 H196 V177"/>
+  </g>
+  <g fill="#77E9F1">
+    <circle cx="46" cy="180" r="4"/><circle cx="64" cy="180" r="4"/>
+    <circle cx="104" cy="180" r="4"/><circle cx="123" cy="180" r="4"/>
+    <circle cx="148" cy="180" r="4"/><circle cx="196" cy="180" r="4"/>
+  </g>
+  <text x="19" y="220" fill="#9EBBD5" font-family="Arial" font-size="10">TREE-BASED GROUPING</text>
+
+  <text x="245" y="91" fill="#8EEBF2" font-family="Arial" font-size="13" font-weight="bold">OBJECTIVE</text>
+  <text x="245" y="112" fill="#E3E7FA" font-family="Arial" font-size="12">Build a hierarchy</text>
+  <text x="245" y="129" fill="#E3E7FA" font-family="Arial" font-size="12">of nested clusters.</text>
+  <text x="245" y="161" fill="#8EEBF2" font-family="Arial" font-size="13" font-weight="bold">STRENGTH</text>
+  <text x="245" y="182" fill="#E3E7FA" font-family="Arial" font-size="12">Shows relationships</text>
+  <text x="245" y="199" fill="#E3E7FA" font-family="Arial" font-size="12">at different levels.</text>
+
+  <path d="M17 235 H458" stroke="#365C78"/>
+  <text x="20" y="260" fill="#8EEBF2" font-family="Arial" font-size="12" font-weight="bold">LIMITATION</text>
+  <text x="20" y="282" fill="#D7DDF0" font-family="Arial" font-size="13">Can be computationally expensive.</text>
+  <rect x="20" y="300" width="435" height="23" rx="7" fill="#17394B"/>
+  <text x="237" y="316" text-anchor="middle" fill="#A4F0F3" font-family="Arial" font-size="11">BEST FOR: NESTED CUSTOMER GROUPS</text>
+
+  <!-- animated dendrogram node -->
+  <circle cx="173" cy="94" r="5" fill="#FFFFFF" filter="url(#glow)">
+    <animate attributeName="opacity" values=".4;1;.4" dur="2s" repeatCount="indefinite"/>
+  </circle>
 </g>
 
-<!-- CORNER ANIMATION -->
-<circle cx="1500" cy="30" r="5" fill="#A77BFF" filter="url(#glow)">
-  <animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/>
-</circle>
+<!-- DBSCAN CARD -->
+<g transform="translate(1059 215)">
+  <rect width="475" height="335" rx="18" fill="#2A2531" stroke="#D8A34E" stroke-width="1.5"/>
+  <rect width="475" height="58" rx="18" fill="#44331F"/>
+  <path d="M0 58 H475" stroke="#B58742"/>
+  <circle cx="29" cy="29" r="13" fill="#F2BC60"/>
+  <text x="29" y="34" text-anchor="middle" fill="#382510" font-family="Arial" font-size="14" font-weight="bold">3</text>
+  <text x="53" y="35" fill="#FFFFFF" font-family="Arial" font-size="21" font-weight="bold">DBSCAN</text>
+  <text x="403" y="34" fill="#FFDC98" font-family="Arial" font-size="11">DENSITY</text>
+
+  <!-- DENSITY CLUSTER -->
+  <rect x="17" y="73" width="210" height="132" rx="11" fill="#211D30" stroke="#6B5135"/>
+  <ellipse cx="72" cy="125" rx="40" ry="29" fill="#FFBE5E" opacity=".07" stroke="#EAB75D" stroke-dasharray="4 4"/>
+  <ellipse cx="166" cy="145" rx="38" ry="28" fill="#4BDDE7" opacity=".07" stroke="#4BDDE7" stroke-dasharray="4 4"/>
+  <g fill="#FFC96D">
+    <circle cx="48" cy="120" r="4"/><circle cx="60" cy="105" r="4"/>
+    <circle cx="73" cy="134" r="4"/><circle cx="84" cy="115" r="4"/>
+    <circle cx="93" cy="137" r="4"/><circle cx="59" cy="144" r="4"/>
+  </g>
+  <g fill="#53DFE8">
+    <circle cx="145" cy="139" r="4"/><circle cx="160" cy="128" r="4"/>
+    <circle cx="176" cy="148" r="4"/><circle cx="188" cy="134" r="4"/>
+    <circle cx="162" cy="161" r="4"/>
+  </g>
+  <circle cx="205" cy="91" r="4" fill="#FFFFFF"/>
+  <circle cx="31" cy="174" r="4" fill="#FFFFFF"/>
+  <text x="19" y="220" fill="#C9B18E" font-family="Arial" font-size="10">DENSITY + NOISE DETECTION</text>
+
+  <text x="245" y="91" fill="#FFDA92" font-family="Arial" font-size="13" font-weight="bold">OBJECTIVE</text>
+  <text x="245" y="112" fill="#E3E7FA" font-family="Arial" font-size="12">Find dense regions</text>
+  <text x="245" y="129" fill="#E3E7FA" font-family="Arial" font-size="12">and identify noise.</text>
+  <text x="245" y="161" fill="#FFDA92" font-family="Arial" font-size="13" font-weight="bold">STRENGTH</text>
+  <text x="245" y="182" fill="#E3E7FA" font-family="Arial" font-size="12">Finds irregular shapes</text>
+  <text x="245" y="199" fill="#E3E7FA" font-family="Arial" font-size="12">and detects outliers.</text>
+
+  <path d="M17 235 H458" stroke="#6B5135"/>
+  <text x="20" y="260" fill="#FFDA92" font-family="Arial" font-size="12" font-weight="bold">LIMITATION</text>
+  <text x="20" y="282" fill="#D7DDF0" font-family="Arial" font-size="13">Sensitive to eps and MinPts settings.</text>
+  <rect x="20" y="300" width="435" height="23" rx="7" fill="#44331F"/>
+  <text x="237" y="316" text-anchor="middle" fill="#FFE0A5" font-family="Arial" font-size="11">BEST FOR: IRREGULAR SHAPES + NOISE</text>
+
+  <!-- animated noise point -->
+  <circle cx="205" cy="91" r="7" fill="none" stroke="#FFFFFF">
+    <animate attributeName="r" values="5;12;5" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</g>
+
+<!-- BOTTOM CONCLUSION -->
+<g transform="translate(65 572)">
+  <rect width="1470" height="52" rx="12" fill="#202746" stroke="#485585"/>
+  <circle cx="27" cy="26" r="9" fill="#8F71E9"/>
+  <path d="M23 26 L26 29 L32 22" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="48" y="21" fill="#C9B6FF" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="1">COMPARISON TAKEAWAY</text>
+  <text x="48" y="40" fill="#E1E7F8" font-family="Arial" font-size="13">
+    K-Means: centroid-based  |  Hierarchical: tree-based  |  DBSCAN: density-based
+  </text>
+  <text x="1435" y="31" text-anchor="end" fill="#8B9CC2" font-family="Arial" font-size="11">MALLMIND • STEP 06</text>
+</g>
+
+<!-- FLOATING DATA PARTICLES -->
+<g fill="#A98AFF" filter="url(#glow)">
+  <circle r="3">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M550 190 Q750 150 900 190"/>
+  </circle>
+  <circle r="3">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M1050 190 Q900 150 700 190"/>
+  </circle>
+</g>
 </svg>
