@@ -39,17 +39,17 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 
 
 <div>
-<img src="https://img.shields.io/badge/Python-172B4D?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter%20Notebook-F28C28?style=for-the-badge&logo=jupyter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-E8A04A?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-D97726?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/scikit--learn-C66A13?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/SciPy-A85D24?style=for-the-badge&logo=scipy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-B87535?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-8C603D?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/K--Means-F28C28?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Hierarchical-172B4D?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/DBSCAN-29466C?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-6D4BC3?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-9A6B2F?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-252B50?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-3B6FC4?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-1B7F91?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-34488A?style=for-the-badge&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-4B3A80?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-17566A?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/K--Means-8A5FD6?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hierarchical-238E9C?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBSCAN-B07D2E?style=for-the-badge&logoColor=white"/>
 </div>
 
 ---
