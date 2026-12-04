@@ -4,6 +4,13 @@
 
 
 
+<img width="1600" height="600" alt="pic " src="https://github.com/user-attachments/assets/8c2597da-6f79-48b7-a4bb-5edcbfa2443a" />
+
+
+
+
+
+
 ---
 
 ## 📄 Problem Statement
@@ -57,6 +64,12 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 ---
 
 ## 🧬 Step 1: Dataset Loading & Exploratory Data Analysis
+
+
+
+
+
+
 
 
 
