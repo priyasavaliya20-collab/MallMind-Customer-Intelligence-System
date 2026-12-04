@@ -29,7 +29,7 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 
 ## 🛠 Tools Used
 
-# 🛠 Tools Used
+
 
 <div>
 <img src="https://img.shields.io/badge/Python-172B4D?style=for-the-badge&logo=python&logoColor=white"/>
