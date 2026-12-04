@@ -1,208 +1,274 @@
 
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="520" viewBox="0 0 1500 520">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
 <defs>
-  <linearGradient id="bg" x2="1" y2="1">
-    <stop stop-color="#090E22"/>
-    <stop offset=".55" stop-color="#191A3D"/>
-    <stop offset="1" stop-color="#102039"/>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#080D20"/>
+    <stop offset=".55" stop-color="#191A3C"/>
+    <stop offset="1" stop-color="#101D35"/>
   </linearGradient>
   <linearGradient id="purple">
     <stop stop-color="#C09AFF"/>
-    <stop offset="1" stop-color="#7044DA"/>
+    <stop offset="1" stop-color="#7545DE"/>
   </linearGradient>
   <linearGradient id="cyan">
-    <stop stop-color="#55EAF0"/>
-    <stop offset="1" stop-color="#328DFF"/>
+    <stop stop-color="#54F0EB"/>
+    <stop offset="1" stop-color="#398CFF"/>
   </linearGradient>
   <linearGradient id="gold">
-    <stop stop-color="#FFE28D"/>
-    <stop offset="1" stop-color="#F2A53F"/>
+    <stop stop-color="#FFE39C"/>
+    <stop offset="1" stop-color="#F4A944"/>
   </linearGradient>
   <filter id="glow">
-    <feGaussianBlur stdDeviation="4" result="b"/>
-    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    <feGaussianBlur stdDeviation="4" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <filter id="shadow">
+    <feGaussianBlur stdDeviation="12"/>
   </filter>
 </defs>
 
 <!-- BACKGROUND -->
-<rect width="1500" height="520" rx="22" fill="url(#bg)"/>
-<circle cx="900" cy="250" r="260" fill="#7853DA" opacity=".06"/>
-<g fill="#A78BFA" opacity=".5">
-  <circle cx="70" cy="65" r="3"/>
-  <circle cx="450" cy="60" r="2"/>
-  <circle cx="1400" cy="90" r="3"/>
-  <circle cx="1450" cy="430" r="2"/>
+<rect width="1600" height="600" rx="24" fill="url(#bg)"/>
+<circle cx="850" cy="260" r="300" fill="#8658FF" opacity=".055"/>
+<circle cx="1370" cy="300" r="250" fill="#38DCE9" opacity=".04"/>
+
+<g fill="#A98BFF">
+  <circle cx="65" cy="70" r="3"/>
+  <circle cx="400" cy="55" r="2"/>
+  <circle cx="930" cy="65" r="3"/>
+  <circle cx="1510" cy="90" r="3"/>
+  <circle cx="1450" cy="490" r="2"/>
+  <circle cx="550" cy="510" r="3"/>
 </g>
 
 <!-- LEFT TITLE -->
-<g transform="translate(65 85)">
-  <rect width="180" height="34" rx="17" fill="#292550" stroke="#8063D3"/>
-  <circle cx="18" cy="17" r="5" fill="#51E6D6"/>
-  <text x="32" y="22" fill="#D2C2FF" font-family="Arial" font-size="12" font-weight="bold" letter-spacing="1.5">STEP 03 • MACHINE LEARNING</text>
+<g transform="translate(75 105)">
+  <rect width="250" height="36" rx="18" fill="#292650" stroke="#765BCE"/>
+  <circle cx="19" cy="18" r="5" fill="#4CE7D6"/>
+  <text x="34" y="23" fill="#CBB8FF" font-size="13"
+        font-family="Arial" letter-spacing="2" font-weight="bold">
+    STEP 04 • UNSUPERVISED ML
+  </text>
 
-  <text x="0" y="112" fill="#FFFFFF" font-size="56" font-family="Arial" font-weight="bold">K-Means</text>
-  <text x="0" y="169" fill="#AD83FF" font-size="56" font-family="Arial" font-weight="bold">Clustering</text>
+  <text x="0" y="115" fill="#FFFFFF" font-size="57"
+        font-family="Arial" font-weight="bold" letter-spacing="-2">
+    Agglomerative
+  </text>
+  <text x="0" y="180" fill="#B58AFF" font-size="57"
+        font-family="Arial" font-weight="bold" letter-spacing="-2">
+    Hierarchical
+  </text>
+  <text x="0" y="245" fill="#FFFFFF" font-size="57"
+        font-family="Arial" font-weight="bold" letter-spacing="-2">
+    Clustering
+  </text>
 
-  <rect x="2" y="191" width="85" height="5" rx="2" fill="url(#cyan)"/>
+  <rect x="2" y="267" width="95" height="5" rx="2" fill="url(#cyan)"/>
 
-  <text x="2" y="235" fill="#DCE3F8" font-family="Arial" font-size="18">Group Similar Customers</text>
-  <text x="2" y="264" fill="#DCE3F8" font-family="Arial" font-size="18">Using Their Shopping Patterns.</text>
+  <text x="3" y="310" fill="#AAB5D4" font-size="16" font-family="Arial">
+    Bottom-Up Clustering Approach
+  </text>
+  <text x="3" y="337" fill="#AAB5D4" font-size="16" font-family="Arial">
+    Similar Customers Merge Together.
+  </text>
 
-  <g transform="translate(0 310)">
-    <rect width="130" height="37" rx="9" fill="#292650" stroke="#8C6CE0"/>
-    <text x="65" y="24" fill="#D5C3FF" font-size="13" text-anchor="middle" font-family="Arial">DATA POINTS</text>
-    <rect x="143" width="125" height="37" rx="9" fill="#153B4B" stroke="#43C8D7"/>
-    <text x="205" y="24" fill="#8AEAF0" font-size="13" text-anchor="middle" font-family="Arial">CENTROIDS</text>
+  <g transform="translate(0 375)">
+    <rect width="116" height="34" rx="8" fill="#302653" stroke="#8C68DC"/>
+    <text x="58" y="22" fill="#D6BFFF" font-size="12" font-family="Arial" font-weight="bold" text-anchor="middle">DENDROGRAM</text>
+    <rect x="127" width="100" height="34" rx="8" fill="#173C4B" stroke="#39B9D0"/>
+    <text x="177" y="22" fill="#91EAF0" font-size="12" font-family="Arial" font-weight="bold" text-anchor="middle">MERGING</text>
   </g>
 </g>
 
-<!-- CENTRAL VISUALIZATION PANEL -->
-<g transform="translate(420 55)">
-  <rect width="660" height="400" rx="19" fill="#171F3C" stroke="#465486" stroke-width="1.5"/>
+<!-- CENTRAL DENDROGRAM PANEL -->
+<g transform="translate(680 70)">
+  <rect width="465" height="445" rx="20" fill="#171E3D" stroke="#4A5586" stroke-width="1.5"/>
+  <rect x="1" y="1" width="463" height="55" rx="19" fill="#252B50"/>
+  <text x="22" y="35" fill="#FFFFFF" font-size="17"
+        font-family="Arial" font-weight="bold">HIERARCHICAL TREE</text>
+  <circle cx="430" cy="28" r="5" fill="#4BE5D4" filter="url(#glow)"/>
 
-  <rect x="1" y="1" width="658" height="52" rx="18" fill="#252C50"/>
-  <circle cx="24" cy="27" r="5" fill="#4CE5CE"/>
-  <text x="42" y="33" fill="#FFFFFF" font-family="Arial" font-size="17" font-weight="bold">CUSTOMER CLUSTER VISUALIZATION</text>
-  <text x="625" y="32" fill="#9DABCD" font-family="Arial" font-size="11" text-anchor="end">K = 3</text>
+  <text x="22" y="82" fill="#AAB7D9" font-size="12" font-family="Arial">
+    DENDROGRAM • CUSTOMER MERGING
+  </text>
 
-  <!-- GRID -->
-  <g stroke="#445071" stroke-width="1" opacity=".35">
-    <path d="M50 95 H625 M50 155 H625 M50 215 H625 M50 275 H625 M50 335 H625"/>
-    <path d="M110 75 V355 M190 75 V355 M270 75 V355 M350 75 V355 M430 75 V355 M510 75 V355 M590 75 V355"/>
+  <!-- TREE CONNECTING LINES -->
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- First-level merges -->
+    <path d="M55 340 V285 H105 V340" stroke="#A77BFF"/>
+    <path d="M155 340 V285 H205 V340" stroke="#48DDE7"/>
+    <path d="M255 340 V285 H305 V340" stroke="#FFC76C"/>
+    <path d="M355 340 V285 H405 V340" stroke="#779BFF"/>
+
+    <!-- Second-level merges -->
+    <path d="M80 285 V220 H180 V220 V285" stroke="#B28AFF"/>
+    <path d="M280 285 V220 H380 V220 V285" stroke="#5EDDE5"/>
+
+    <!-- Final merge -->
+    <path d="M130 220 V145 H330 V145 V220" stroke="url(#purple)" stroke-width="4"/>
   </g>
 
-  <!-- CLUSTER BACKGROUNDS -->
-  <ellipse cx="180" cy="165" rx="95" ry="70" fill="#A77BFF" opacity=".07" stroke="#A77BFF" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <ellipse cx="455" cy="165" rx="100" ry="70" fill="#40DBE7" opacity=".07" stroke="#40DBE7" stroke-width="1.5" stroke-dasharray="6 5"/>
-  <ellipse cx="315" cy="305" rx="105" ry="48" fill="#FFC96C" opacity=".07" stroke="#FFC96C" stroke-width="1.5" stroke-dasharray="6 5"/>
-
-  <!-- PURPLE CUSTOMER POINTS -->
-  <g fill="#B58DFF">
-    <circle cx="115" cy="137" r="6"/>
-    <circle cx="145" cy="175" r="6"/>
-    <circle cx="170" cy="118" r="6"/>
-    <circle cx="194" cy="151" r="6"/>
-    <circle cx="220" cy="180" r="6"/>
-    <circle cx="155" cy="208" r="6"/>
-    <circle cx="203" cy="205" r="6"/>
-    <circle cx="105" cy="182" r="6"/>
+  <!-- ANIMATED MERGING HIGHLIGHTS -->
+  <g fill="none" stroke-width="4" stroke-linecap="round" filter="url(#glow)">
+    <path d="M55 340 V285 H105 V340" stroke="#B88BFF"
+          stroke-dasharray="160" stroke-dashoffset="160">
+      <animate attributeName="stroke-dashoffset" values="160;0;0;160" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M155 340 V285 H205 V340" stroke="#50E6EA"
+          stroke-dasharray="160" stroke-dashoffset="160">
+      <animate attributeName="stroke-dashoffset" values="160;0;0;160" begin="1s" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M80 285 V220 H180" stroke="#B88BFF"
+          stroke-dasharray="160" stroke-dashoffset="160">
+      <animate attributeName="stroke-dashoffset" values="160;0;0;160" begin="2s" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M280 285 V220 H380" stroke="#50E6EA"
+          stroke-dasharray="160" stroke-dashoffset="160">
+      <animate attributeName="stroke-dashoffset" values="160;0;0;160" begin="2.5s" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M130 220 V145 H330" stroke="#B88BFF"
+          stroke-dasharray="260" stroke-dashoffset="260">
+      <animate attributeName="stroke-dashoffset" values="260;0;0;260" begin="3.5s" dur="5s" repeatCount="indefinite"/>
+    </path>
   </g>
 
-  <!-- CYAN CUSTOMER POINTS -->
-  <g fill="#4BE1EA">
-    <circle cx="390" cy="128" r="6"/>
-    <circle cx="420" cy="178" r="6"/>
-    <circle cx="448" cy="115" r="6"/>
-    <circle cx="476" cy="153" r="6"/>
-    <circle cx="505" cy="184" r="6"/>
-    <circle cx="470" cy="207" r="6"/>
-    <circle cx="525" cy="135" r="6"/>
-    <circle cx="402" cy="207" r="6"/>
-  </g>
-
-  <!-- GOLD CUSTOMER POINTS -->
-  <g fill="#FFD078">
-    <circle cx="245" cy="290" r="6"/>
-    <circle cx="280" cy="315" r="6"/>
-    <circle cx="310" cy="282" r="6"/>
-    <circle cx="340" cy="319" r="6"/>
-    <circle cx="375" cy="289" r="6"/>
-    <circle cx="295" cy="344" r="6"/>
-    <circle cx="355" cy="350" r="6"/>
-    <circle cx="235" cy="340" r="6"/>
-  </g>
-
-  <!-- MOVING POINTS: ASSIGNMENT ANIMATION -->
+  <!-- CUSTOMER DATA POINTS -->
   <g>
-    <circle cx="300" cy="105" r="6" fill="#FFFFFF" filter="url(#glow)">
-      <animate attributeName="cx" values="300;180;180;300" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="105;165;165;105" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="320" cy="235" r="6" fill="#FFFFFF" filter="url(#glow)">
-      <animate attributeName="cx" values="320;455;455;320" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="235;165;165;235" dur="6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="180" cy="260" r="6" fill="#FFFFFF" filter="url(#glow)">
-      <animate attributeName="cx" values="180;315;315;180" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="260;305;305;260" dur="6s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- CENTROIDS -->
-  <g filter="url(#glow)">
-    <g>
-      <circle cx="180" cy="165" r="14" fill="#5D399C" stroke="#E2CDFF" stroke-width="2"/>
-      <path d="M173 165 H187 M180 158 V172" stroke="#FFFFFF" stroke-width="3"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0;7 -5;0 0" dur="4s" repeatCount="indefinite"/>
+    <g fill="#B78AFF" filter="url(#glow)">
+      <circle cx="55" cy="340" r="7"/>
+      <circle cx="105" cy="340" r="7"/>
     </g>
-    <g>
-      <circle cx="455" cy="165" r="14" fill="#176B7D" stroke="#B7FAFF" stroke-width="2"/>
-      <path d="M448 165 H462 M455 158 V172" stroke="#FFFFFF" stroke-width="3"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0;-6 5;0 0" dur="4.5s" repeatCount="indefinite"/>
+    <g fill="#4DE2E9" filter="url(#glow)">
+      <circle cx="155" cy="340" r="7"/>
+      <circle cx="205" cy="340" r="7"/>
     </g>
-    <g>
-      <circle cx="315" cy="305" r="14" fill="#9A6726" stroke="#FFF0B7" stroke-width="2"/>
-      <path d="M308 305 H322 M315 298 V312" stroke="#FFFFFF" stroke-width="3"/>
-      <animateTransform attributeName="transform" type="translate" values="0 0;5 -4;0 0" dur="3.8s" repeatCount="indefinite"/>
+    <g fill="#FFD078" filter="url(#glow)">
+      <circle cx="255" cy="340" r="7"/>
+      <circle cx="305" cy="340" r="7"/>
+    </g>
+    <g fill="#83A6FF" filter="url(#glow)">
+      <circle cx="355" cy="340" r="7"/>
+      <circle cx="405" cy="340" r="7"/>
     </g>
   </g>
 
-  <!-- CENTROID LABELS -->
-  <g font-family="Arial" font-size="11" font-weight="bold">
-    <text x="180" y="91" text-anchor="middle" fill="#C8ACFF">CENTROID 1</text>
-    <text x="455" y="91" text-anchor="middle" fill="#79EAF0">CENTROID 2</text>
-    <text x="315" y="375" text-anchor="middle" fill="#FFD68C">CENTROID 3</text>
+  <!-- MERGING NODES -->
+  <g>
+    <circle cx="80" cy="285" r="6" fill="#C09AFF"/>
+    <circle cx="180" cy="285" r="6" fill="#C09AFF"/>
+    <circle cx="280" cy="285" r="6" fill="#63E5EA"/>
+    <circle cx="380" cy="285" r="6" fill="#63E5EA"/>
+    <circle cx="130" cy="220" r="7" fill="#BB91FF" filter="url(#glow)"/>
+    <circle cx="330" cy="220" r="7" fill="#63E5EA" filter="url(#glow)"/>
+    <circle cx="230" cy="145" r="9" fill="#FFFFFF" filter="url(#glow)">
+      <animate attributeName="r" values="7;11;7" dur="2s" repeatCount="indefinite"/>
+    </circle>
   </g>
 
-  <!-- DATA CONNECTIONS -->
-  <g stroke-width="1.5" stroke-dasharray="4 5" opacity=".55" fill="none">
-    <path d="M300 105 L180 165" stroke="#B58DFF"/>
-    <path d="M320 235 L455 165" stroke="#4BE1EA"/>
-    <path d="M180 260 L315 305" stroke="#FFD078"/>
+  <!-- TREE LABELS -->
+  <g font-family="Arial" font-size="11" fill="#B8C4E1" text-anchor="middle">
+    <text x="55" y="365">C1</text>
+    <text x="105" y="365">C2</text>
+    <text x="155" y="365">C3</text>
+    <text x="205" y="365">C4</text>
+    <text x="255" y="365">C5</text>
+    <text x="305" y="365">C6</text>
+    <text x="355" y="365">C7</text>
+    <text x="405" y="365">C8</text>
   </g>
+
+  <rect x="22" y="390" width="421" height="35" rx="8" fill="#252B50"/>
+  <text x="232" y="413" fill="#C8B4FF" font-size="12"
+        font-family="Arial" text-anchor="middle">
+    INDIVIDUAL POINTS → SMALL CLUSTERS → ONE TREE
+  </text>
 </g>
 
-<!-- RIGHT EXPLANATION PANEL -->
-<g transform="translate(1100 75)">
-  <text x="0" y="15" fill="#FFFFFF" font-size="19" font-family="Arial" font-weight="bold">HOW IT WORKS</text>
-  <rect x="0" y="28" width="65" height="4" rx="2" fill="url(#cyan)"/>
+<!-- RIGHT PROCESS PANEL -->
+<g transform="translate(1170 70)">
+  <rect width="355" height="445" rx="20" fill="#171E3D" stroke="#4A5586" stroke-width="1.5"/>
+  <rect x="1" y="1" width="353" height="55" rx="19" fill="#252B50"/>
+  <text x="20" y="35" fill="#FFFFFF" font-size="17"
+        font-family="Arial" font-weight="bold">HOW IT WORKS</text>
 
   <!-- STEP 1 -->
-  <circle cx="19" cy="85" r="17" fill="#38275D" stroke="#A77BFF"/>
-  <text x="19" y="90" fill="#FFFFFF" font-family="Arial" font-size="13" text-anchor="middle">1</text>
-  <text x="48" y="81" fill="#D9C8FF" font-family="Arial" font-size="15" font-weight="bold">Choose K</text>
-  <text x="48" y="101" fill="#9BA9C9" font-family="Arial" font-size="12">Select cluster count</text>
+  <g transform="translate(20 82)">
+    <circle cx="23" cy="23" r="22" fill="#322653" stroke="#A77BFF"/>
+    <g fill="#C3A5FF">
+      <circle cx="16" cy="16" r="4"/>
+      <circle cx="30" cy="16" r="4"/>
+      <circle cx="23" cy="29" r="4"/>
+    </g>
+    <text x="60" y="18" fill="#FFFFFF" font-size="14" font-family="Arial" font-weight="bold">START WITH POINTS</text>
+    <text x="60" y="39" fill="#9EABC9" font-size="11" font-family="Arial">Each customer is separate</text>
+  </g>
+
+  <path d="M43 130 V151" stroke="#8170C9" stroke-width="2" stroke-dasharray="3 4"/>
 
   <!-- STEP 2 -->
-  <circle cx="19" cy="157" r="17" fill="#183F4D" stroke="#43DCE7"/>
-  <text x="19" y="162" fill="#FFFFFF" font-family="Arial" font-size="13" text-anchor="middle">2</text>
-  <text x="48" y="153" fill="#8DECF0" font-family="Arial" font-size="15" font-weight="bold">Initialize Centroids</text>
-  <text x="48" y="173" fill="#9BA9C9" font-family="Arial" font-size="12">Choose initial centers</text>
+  <g transform="translate(20 158)">
+    <circle cx="23" cy="23" r="22" fill="#173D4C" stroke="#46C9DB"/>
+    <path d="M13 23 H33 M23 13 V33" stroke="#63E5ED" stroke-width="2"/>
+    <circle cx="23" cy="23" r="5" fill="#63E5ED"/>
+    <text x="60" y="18" fill="#FFFFFF" font-size="14" font-family="Arial" font-weight="bold">FIND CLOSEST PAIR</text>
+    <text x="60" y="39" fill="#9EABC9" font-size="11" font-family="Arial">Compare distances</text>
+  </g>
+
+  <path d="M43 206 V227" stroke="#8170C9" stroke-width="2" stroke-dasharray="3 4"/>
 
   <!-- STEP 3 -->
-  <circle cx="19" cy="229" r="17" fill="#4A371F" stroke="#F4BE62"/>
-  <text x="19" y="234" fill="#FFFFFF" font-family="Arial" font-size="13" text-anchor="middle">3</text>
-  <text x="48" y="225" fill="#FFDB98" font-family="Arial" font-size="15" font-weight="bold">Assign Points</text>
-  <text x="48" y="245" fill="#9BA9C9" font-family="Arial" font-size="12">Find nearest centroid</text>
+  <g transform="translate(20 234)">
+    <circle cx="23" cy="23" r="22" fill="#45351F" stroke="#D9A74E"/>
+    <circle cx="16" cy="23" r="7" fill="#FFD27D"/>
+    <circle cx="30" cy="23" r="7" fill="#FFD27D"/>
+    <path d="M23 23 H23" stroke="#FFF" stroke-width="2"/>
+    <text x="60" y="18" fill="#FFFFFF" font-size="14" font-family="Arial" font-weight="bold">MERGE CLUSTERS</text>
+    <text x="60" y="39" fill="#9EABC9" font-size="11" font-family="Arial">Join similar customers</text>
+  </g>
+
+  <path d="M43 282 V303" stroke="#8170C9" stroke-width="2" stroke-dasharray="3 4"/>
 
   <!-- STEP 4 -->
-  <circle cx="19" cy="301" r="17" fill="#302A5C" stroke="#A77BFF"/>
-  <text x="19" y="306" fill="#FFFFFF" font-family="Arial" font-size="13" text-anchor="middle">4</text>
-  <text x="48" y="297" fill="#D4C3FF" font-family="Arial" font-size="15" font-weight="bold">Update Centroids</text>
-  <text x="48" y="317" fill="#9BA9C9" font-family="Arial" font-size="12">Calculate new centers</text>
+  <g transform="translate(20 310)">
+    <circle cx="23" cy="23" r="22" fill="#202F53" stroke="#779EFF"/>
+    <path d="M12 31 V21 H23 V13 M23 21 H34 V31" fill="none" stroke="#91B3FF" stroke-width="2.5"/>
+    <text x="60" y="18" fill="#FFFFFF" font-size="14" font-family="Arial" font-weight="bold">BUILD DENDROGRAM</text>
+    <text x="60" y="39" fill="#9EABC9" font-size="11" font-family="Arial">Repeat until one cluster</text>
+  </g>
 
-  <!-- STEP 5 -->
-  <circle cx="19" cy="373" r="17" fill="#153E49" stroke="#42DCE7"/>
-  <text x="19" y="378" fill="#FFFFFF" font-family="Arial" font-size="13" text-anchor="middle">5</text>
-  <text x="48" y="369" fill="#8DECF0" font-family="Arial" font-size="15" font-weight="bold">Final Clusters</text>
-  <text x="48" y="389" fill="#9BA9C9" font-family="Arial" font-size="12">Repeat until convergence</text>
+  <!-- BOTTOM BADGE -->
+  <rect x="20" y="385" width="315" height="40" rx="10" fill="#292650" stroke="#765BCE"/>
+  <text x="177" y="410" text-anchor="middle" fill="#D5C2FF"
+        font-family="Arial" font-size="13" font-weight="bold">
+    BOTTOM-UP APPROACH
+  </text>
 </g>
 
-<!-- BOTTOM FOOTER -->
-<path d="M60 475 H1440" stroke="#48517B" opacity=".8"/>
-<text x="65" y="500" fill="#AAB7D4" font-family="Arial" font-size="13" letter-spacing="1.5">UNSUPERVISED LEARNING</text>
-<circle cx="300" cy="495" r="3" fill="#A77BFF"/>
-<text x="320" y="500" fill="#AAB7D4" font-family="Arial" font-size="13" letter-spacing="1.5">CUSTOMER SEGMENTATION</text>
-<circle cx="600" cy="495" r="3" fill="#45DFE9"/>
-<text x="620" y="500" fill="#AAB7D4" font-family="Arial" font-size="13" letter-spacing="1.5">ITERATIVE CLUSTERING</text>
+<!-- ANIMATED DATA CONNECTIONS -->
+<g fill="none" stroke="#8A72E5" stroke-width="1.5" stroke-dasharray="5 7" opacity=".65">
+  <path d="M600 250 Q640 210 670 240"/>
+  <path d="M600 360 Q640 390 670 360"/>
+</g>
+<g fill="#55E8ED" filter="url(#glow)">
+  <circle r="4">
+    <animateMotion dur="3s" repeatCount="indefinite" path="M600 250 Q640 210 670 240"/>
+  </circle>
+  <circle r="4">
+    <animateMotion dur="3.5s" repeatCount="indefinite" path="M600 360 Q640 390 670 360"/>
+  </circle>
+</g>
+
+<!-- FOOTER -->
+<path d="M70 540 H1530" stroke="#48517C" opacity=".8"/>
+<g font-family="Arial" font-size="13" fill="#AAB6D5" letter-spacing="1.5">
+  <text x="80" y="570">CUSTOMER SIMILARITY</text>
+  <circle cx="335" cy="565" r="3" fill="#A77BFF"/>
+  <text x="355" y="570">BOTTOM-UP MERGING</text>
+  <circle cx="605" cy="565" r="3" fill="#42DCE7"/>
+  <text x="625" y="570">DENDROGRAM VISUALIZATION</text>
+</g>
+
 </svg>
