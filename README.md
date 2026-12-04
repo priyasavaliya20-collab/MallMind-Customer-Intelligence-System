@@ -50,6 +50,7 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 <img src="https://img.shields.io/badge/K--Means-8A5FD6?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hierarchical-238E9C?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/DBSCAN-B07D2E?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/PCA-4A74D9?style=for-the-badge&logoColor=white"/>  
 </div>
 
 ---
@@ -57,9 +58,15 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 
 ## 🎬 Project Demo
 
+
 <a href="https://drive.google.com/file/d/1OBFsj5vZWe6Vswdbbls0kiipk7JmV345/view?usp=sharing">
-  <img src="https://img.shields.io/badge/WATCH%20DEMO-GOOGLE%20DRIVE-F05A8A?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=7440A8"/>
+  <img src="https://img.shields.io/badge/WATCH%20DEMO-GOOGLE%20DRIVE-8A5FD6?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=252B50"/>
 </a>
+
+
+
+
+
 
 ---
 
