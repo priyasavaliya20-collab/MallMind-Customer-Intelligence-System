@@ -29,20 +29,30 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 
 ## 🛠 Tools Used
 
-![Python](https://img.shields.io/badge/Python-3.13-0B1F3A?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-0F766E?style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+# 🛠 Tools Used
+
+<div>
+<img src="https://img.shields.io/badge/Python-172B4D?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-F28C28?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-E8A04A?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-D97726?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-C66A13?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/SciPy-A85D24?style=for-the-badge&logo=scipy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-B87535?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-8C603D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/K--Means-F28C28?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hierarchical-172B4D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/DBSCAN-29466C?style=for-the-badge&logoColor=white"/>
+</div>
 
 ---
 
+
 ## 🎬 Project Demo
 
-▶️ _Demo video link will be added here._
+<a href="https://drive.google.com/file/d/1OBFsj5vZWe6Vswdbbls0kiipk7JmV345/view?usp=sharing">
+  <img src="https://img.shields.io/badge/WATCH%20DEMO-GOOGLE%20DRIVE-F05A8A?style=for-the-badge&logo=googledrive&logoColor=white&labelColor=7440A8"/>
+</a>
 
 ---
 
