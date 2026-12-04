@@ -1,0 +1,11 @@
+# Tested with Python 3.13
+pandas==2.3.3
+numpy==2.3.4
+matplotlib==3.10.7
+seaborn==0.13.2
+scikit-learn==1.7.2
+scipy==1.16.3
+
+# Needed for the styled cluster profile tables and to run the notebook
+jinja2==3.1.6
+notebook==7.4.7
