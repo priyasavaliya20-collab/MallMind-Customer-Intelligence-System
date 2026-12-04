@@ -119,6 +119,7 @@ df['Gender'] = LabelEncoder().fit_transform(df['Gender'])   # Female = 0, Male =
 ## 🔧 Step 2: Feature Scaling & Feature Selection
 
 
+<img width="1600" height="600" alt="pic " src="https://github.com/user-attachments/assets/217a5836-71da-4157-9be9-b98ded086753" />
 
 
 
@@ -147,6 +148,13 @@ df_2f = df_scaled[['Annual_Income', 'Spending_Score']]
 ---
 
 ## 📐 Step 3: K-Means Clustering
+
+
+
+<img width="1500" height="520" alt="pic " src="https://github.com/user-attachments/assets/432aa48e-1ac1-41db-a12b-ba1e26a2d193" />
+
+
+
 
 
 
@@ -193,6 +201,13 @@ df['KMeans_Cluster'] = kmeans.fit_predict(df_2f)
 ## 🌳 Step 4: Agglomerative Hierarchical Clustering
 
 
+<img width="1600" height="600" alt="pic " src="https://github.com/user-attachments/assets/3ffb7175-e99a-44ee-837f-d4e680df8566" />
+
+
+
+
+
+
 
 ### 4.1 Dendrogram
 
@@ -229,6 +244,13 @@ df['Hier_Cluster'] = hier_model.fit_predict(df_2f)
 
 ## 🔵 Step 5: DBSCAN Clustering
 
+<img width="1600" height="600" alt="pic " src="https://github.com/user-attachments/assets/d2199e2d-b994-4ac3-b616-fc4d3a9e223d" />
+
+
+
+
+
+
 
 
 ### 5.1 Parameter Tuning
@@ -261,6 +283,12 @@ df['DBSCAN_Cluster'] = dbscan.fit_predict(df_2f)      # -1 = noise
 ## 📈 Step 6: Algorithm Comparison
 
 
+<img width="1600" height="650" alt="pic " src="https://github.com/user-attachments/assets/b87737ef-623c-43ba-8c8e-6e6f24c3c745" />
+
+
+
+
+
 
 | Algorithm | Clusters | Silhouette Score | Noise Points | Needs k in advance |
 |---|---|---|---|---|
@@ -275,6 +303,14 @@ df['DBSCAN_Cluster'] = dbscan.fit_predict(df_2f)      # -1 = noise
 ---
 
 ## 💡 Step 7: Business Insights & Recommendations
+
+
+<img width="1600" height="600" alt="pic " src="https://github.com/user-attachments/assets/49c62dae-303b-4f83-b201-441c54e81156" />
+
+
+
+
+
 
 | Segment | Customers | Recommended Marketing Action |
 |---|---|---|
