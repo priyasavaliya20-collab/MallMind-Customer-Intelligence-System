@@ -1,1 +1,310 @@
 
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#080D20"/>
+    <stop offset=".55" stop-color="#191A3C"/>
+    <stop offset="1" stop-color="#101D35"/>
+  </linearGradient>
+  <linearGradient id="purple">
+    <stop stop-color="#BB91FF"/>
+    <stop offset="1" stop-color="#7041D9"/>
+  </linearGradient>
+  <linearGradient id="cyan">
+    <stop stop-color="#49E8E9"/>
+    <stop offset="1" stop-color="#438DFF"/>
+  </linearGradient>
+  <linearGradient id="gold">
+    <stop stop-color="#FFE49A"/>
+    <stop offset="1" stop-color="#F5A843"/>
+  </linearGradient>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="4" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow">
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+</defs>
+
+<!-- BACKGROUND -->
+<rect width="1600" height="600" rx="24" fill="url(#bg)"/>
+<circle cx="830" cy="290" r="300" fill="#8A5AFF" opacity=".055"/>
+<circle cx="1350" cy="250" r="250" fill="#35DCEB" opacity=".045"/>
+
+<g fill="#A98AFF">
+  <circle cx="65" cy="65" r="3"/>
+  <circle cx="375" cy="65" r="2"/>
+  <circle cx="900" cy="75" r="3"/>
+  <circle cx="1510" cy="90" r="3"/>
+  <circle cx="1460" cy="490" r="2"/>
+  <circle cx="570" cy="500" r="3"/>
+</g>
+
+<!-- LEFT TITLE -->
+<g transform="translate(75 95)">
+  <rect width="238" height="36" rx="18" fill="#292650" stroke="#765BCE"/>
+  <circle cx="19" cy="18" r="5" fill="#48E8D9"/>
+  <text x="34" y="23" fill="#CBB8FF" font-size="13" font-family="Arial" letter-spacing="2" font-weight="bold">RETAIL INTELLIGENCE</text>
+
+  <text x="0" y="120" font-family="Arial" font-size="76" font-weight="bold" fill="#FFFFFF" letter-spacing="-3">
+    Mall<tspan fill="#AC80FF">Mind</tspan>
+  </text>
+
+  <rect x="3" y="140" width="85" height="5" rx="2" fill="url(#cyan)"/>
+
+  <text x="3" y="188" fill="#FFFFFF" font-family="Arial" font-size="27" font-weight="bold">Customer Intelligence</text>
+  <text x="3" y="222" fill="#FFFFFF" font-family="Arial" font-size="27" font-weight="bold">System</text>
+
+  <text x="3" y="269" fill="#AAB5D4" font-family="Arial" font-size="16">Discover Customer Patterns.</text>
+  <text x="3" y="295" fill="#AAB5D4" font-family="Arial" font-size="16">Understand Shopping Behaviour.</text>
+
+  <!-- FEATURE TAGS -->
+  <g transform="translate(0 340)" font-family="Arial" font-size="12" font-weight="bold">
+    <rect width="90" height="32" rx="8" fill="#29234D" stroke="#8D68E5"/>
+    <text x="45" y="21" fill="#D3BCFF" text-anchor="middle">PYTHON</text>
+    <rect x="102" width="100" height="32" rx="8" fill="#153A4A" stroke="#35BBD3"/>
+    <text x="152" y="21" fill="#83EFFF" text-anchor="middle">CLUSTERING</text>
+    <rect x="214" width="90" height="32" rx="8" fill="#46351F" stroke="#C18D44"/>
+    <text x="259" y="21" fill="#FFE09C" text-anchor="middle">PCA</text>
+  </g>
+</g>
+
+<!-- CENTRAL MALL -->
+<g transform="translate(420 120)">
+  <ellipse cx="220" cy="365" rx="200" ry="17" fill="#000" opacity=".35" filter="url(#shadow)"/>
+
+  <!-- BUILDING -->
+  <rect x="25" y="105" width="390" height="250" rx="14" fill="#202B50" stroke="#7884C6" stroke-width="2"/>
+  <path d="M25 125 L220 30 L415 125 Z" fill="#35396E" stroke="#9980E9" stroke-width="2"/>
+
+  <rect x="135" y="66" width="170" height="36" rx="8" fill="#171E3C" stroke="#A17CFF"/>
+  <text x="220" y="90" fill="#FFFFFF" font-size="18" text-anchor="middle" font-family="Arial" font-weight="bold">SHOPPING MALL</text>
+
+  <!-- WINDOWS -->
+  <g fill="#28647B" stroke="#70DDEB" stroke-width="1.5">
+    <rect x="52" y="145" width="82" height="62" rx="4"/>
+    <rect x="153" y="145" width="82" height="62" rx="4"/>
+    <rect x="254" y="145" width="82" height="62" rx="4"/>
+    <rect x="355" y="145" width="38" height="62" rx="4"/>
+  </g>
+  <g stroke="#D9F8FF" opacity=".6" stroke-width="3">
+    <path d="M64 153 V199 M165 153 V199 M266 153 V199"/>
+  </g>
+
+  <!-- STORES -->
+  <g>
+    <rect x="45" y="232" width="105" height="93" rx="5" fill="#171D3B" stroke="#A77BFF"/>
+    <rect x="165" y="232" width="105" height="93" rx="5" fill="#171D3B" stroke="#43DCE7"/>
+    <rect x="285" y="232" width="105" height="93" rx="5" fill="#171D3B" stroke="#F6BD64"/>
+
+    <rect x="45" y="232" width="105" height="18" fill="#8458D7"/>
+    <rect x="165" y="232" width="105" height="18" fill="#27B8CC"/>
+    <rect x="285" y="232" width="105" height="18" fill="#D49B45"/>
+
+    <g fill="#FFFFFF" font-family="Arial" font-size="11" text-anchor="middle">
+      <text x="97" y="271">FASHION</text>
+      <text x="217" y="271">TECH</text>
+      <text x="337" y="271">LIFESTYLE</text>
+    </g>
+
+    <g fill="#493875">
+      <rect x="83" y="282" width="28" height="43"/>
+    </g>
+    <rect x="203" y="282" width="28" height="43" fill="#236E83"/>
+    <rect x="323" y="282" width="28" height="43" fill="#9B692D"/>
+  </g>
+
+  <!-- SHOPPING BAG 1 -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="3s" repeatCount="indefinite"/>
+    <g transform="translate(15 290)">
+      <path d="M0 15 H52 L47 69 H5 Z" fill="url(#purple)"/>
+      <path d="M13 16 Q13 -8 26 -8 Q39 -8 39 16" fill="none" stroke="#E0D0FF" stroke-width="4"/>
+      <path d="M13 40 H39" stroke="#FFFFFF" opacity=".5" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- SHOPPING BAG 2 -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="3.5s" repeatCount="indefinite"/>
+    <g transform="translate(385 298)">
+      <path d="M0 14 H45 L41 65 H4 Z" fill="url(#gold)"/>
+      <path d="M11 15 Q11 -5 23 -5 Q35 -5 35 15" fill="none" stroke="#FFF0BB" stroke-width="3"/>
+    </g>
+  </g>
+</g>
+
+<!-- FLOATING CUSTOMER ICONS -->
+<g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="3.8s" repeatCount="indefinite"/>
+    <g transform="translate(460 95)">
+      <circle r="26" fill="#292650" stroke="#A77BFF" stroke-width="2"/>
+      <circle cy="-7" r="7" fill="#D0B8FF"/>
+      <path d="M-13 13 Q0 -5 13 13" fill="#A77BFF"/>
+    </g>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="4s" repeatCount="indefinite"/>
+    <g transform="translate(825 125)">
+      <circle r="26" fill="#153B4E" stroke="#4BDFE9" stroke-width="2"/>
+      <circle cy="-7" r="7" fill="#B2F9FF"/>
+      <path d="M-13 13 Q0 -5 13 13" fill="#42BFD4"/>
+    </g>
+  </g>
+</g>
+
+<!-- ANALYTICS PANEL -->
+<g transform="translate(1000 65)">
+  <rect width="525" height="455" rx="20" fill="#171E3D" stroke="#475584" stroke-width="1.5"/>
+
+  <rect x="1" y="1" width="523" height="57" rx="19" fill="#252B50"/>
+  <circle cx="25" cy="29" r="5" fill="#4CE7CF"/>
+  <text x="43" y="35" fill="#FFFFFF" font-size="18" font-family="Arial" font-weight="bold">INTELLIGENCE DASHBOARD</text>
+  <circle cx="490" cy="29" r="5" fill="#50E4D2" filter="url(#glow)"/>
+
+  <!-- TOP FEATURE CARDS -->
+  <g transform="translate(18 76)">
+    <rect width="153" height="82" rx="12" fill="#292650" stroke="#785BC4"/>
+    <circle cx="27" cy="29" r="13" fill="#A77BFF" opacity=".25"/>
+    <circle cx="23" cy="26" r="5" fill="#D5BEFF"/>
+    <circle cx="32" cy="26" r="5" fill="#D5BEFF"/>
+    <path d="M15 39 Q27 26 39 39" fill="#A77BFF"/>
+    <text x="49" y="30" fill="#D0BFFF" font-size="12" font-family="Arial">CUSTOMER</text>
+    <text x="49" y="47" fill="#FFFFFF" font-size="12" font-family="Arial" font-weight="bold">PROFILING</text>
+  </g>
+
+  <g transform="translate(186 76)">
+    <rect width="153" height="82" rx="12" fill="#173B4B" stroke="#358FA8"/>
+    <g fill="#45DCE9">
+      <circle cx="23" cy="26" r="5"/>
+      <circle cx="37" cy="22" r="5"/>
+      <circle cx="32" cy="39" r="5"/>
+      <circle cx="17" cy="42" r="5"/>
+    </g>
+    <text x="54" y="30" fill="#9CEAF1" font-size="12" font-family="Arial">BEHAVIOUR</text>
+    <text x="54" y="47" fill="#FFFFFF" font-size="12" font-family="Arial" font-weight="bold">ANALYSIS</text>
+  </g>
+
+  <g transform="translate(354 76)">
+    <rect width="153" height="82" rx="12" fill="#46351F" stroke="#B88C4B"/>
+    <path d="M17 43 L26 31 L35 35 L43 17" fill="none" stroke="#FFCE79" stroke-width="3"/>
+    <path d="M36 17 H43 V24" fill="none" stroke="#FFCE79" stroke-width="2"/>
+    <text x="55" y="30" fill="#FFE0A0" font-size="12" font-family="Arial">SHOPPING</text>
+    <text x="55" y="47" fill="#FFFFFF" font-size="12" font-family="Arial" font-weight="bold">PATTERNS</text>
+  </g>
+
+  <!-- CLUSTERING VISUALIZATION -->
+  <g transform="translate(18 176)">
+    <rect width="235" height="242" rx="13" fill="#202746" stroke="#495681"/>
+    <text x="14" y="27" fill="#FFFFFF" font-size="14" font-family="Arial" font-weight="bold">CUSTOMER CLUSTERS</text>
+    <text x="14" y="46" fill="#96A7CC" font-size="10" font-family="Arial">Behaviour-based grouping</text>
+
+    <g fill="none" stroke-width="1.2" opacity=".2">
+      <path d="M20 75 H215 M20 125 H215 M20 175 H215" stroke="#91A1D4"/>
+      <path d="M70 60 V205 M130 60 V205 M190 60 V205" stroke="#91A1D4"/>
+    </g>
+
+    <!-- PURPLE CLUSTER -->
+    <ellipse cx="72" cy="103" rx="39" ry="31" fill="#9E70FF" opacity=".09" stroke="#A77BFF" stroke-dasharray="4 4"/>
+    <g fill="#B18AFF">
+      <circle cx="52" cy="94" r="4"/><circle cx="65" cy="84" r="4"/>
+      <circle cx="78" cy="103" r="4"/><circle cx="91" cy="91" r="4"/>
+      <circle cx="61" cy="116" r="4"/><circle cx="82" cy="121" r="4"/>
+    </g>
+
+    <!-- CYAN CLUSTER -->
+    <ellipse cx="164" cy="105" rx="35" ry="29" fill="#42DFEA" opacity=".08" stroke="#42DFEA" stroke-dasharray="4 4"/>
+    <g fill="#4DE1EC">
+      <circle cx="148" cy="96" r="4"/><circle cx="164" cy="87" r="4"/>
+      <circle cx="177" cy="105" r="4"/><circle cx="157" cy="116" r="4"/>
+      <circle cx="180" cy="120" r="4"/>
+    </g>
+
+    <!-- GOLD CLUSTER -->
+    <ellipse cx="104" cy="173" rx="43" ry="24" fill="#FFC76C" opacity=".08" stroke="#FFC76C" stroke-dasharray="4 4"/>
+    <g fill="#FFCA70">
+      <circle cx="80" cy="170" r="4"/><circle cx="96" cy="161" r="4"/>
+      <circle cx="110" cy="181" r="4"/><circle cx="127" cy="170" r="4"/>
+    </g>
+
+    <!-- OUTLIERS -->
+    <g fill="#FFFFFF">
+      <circle cx="199" cy="177" r="3"/>
+      <circle cx="35" cy="186" r="3"/>
+      <circle cx="200" cy="70" r="3"/>
+    </g>
+
+    <g font-family="Arial" font-size="10" fill="#B8C4E1">
+      <circle cx="25" cy="221" r="4" fill="#B18AFF"/>
+      <text x="34" y="225">Group A</text>
+      <circle cx="105" cy="221" r="4" fill="#4DE1EC"/>
+      <text x="114" y="225">Group B</text>
+      <circle cx="185" cy="221" r="4" fill="#FFCA70"/>
+      <text x="194" y="225">C</text>
+    </g>
+  </g>
+
+  <!-- ALGORITHM AND PCA PANEL -->
+  <g transform="translate(267 176)">
+    <rect width="240" height="242" rx="13" fill="#202746" stroke="#495681"/>
+    <text x="14" y="27" fill="#FFFFFF" font-size="14" font-family="Arial" font-weight="bold">ML WORKFLOW</text>
+
+    <!-- KMEANS -->
+    <rect x="14" y="43" width="212" height="39" rx="8" fill="#302853" stroke="#8D6BDA"/>
+    <circle cx="34" cy="62" r="9" fill="#A77BFF" opacity=".3"/>
+    <circle cx="34" cy="62" r="4" fill="#D6C0FF"/>
+    <text x="53" y="67" fill="#D7C3FF" font-family="Arial" font-size="13" font-weight="bold">K-MEANS CLUSTERING</text>
+
+    <!-- HIERARCHICAL -->
+    <rect x="14" y="91" width="212" height="39" rx="8" fill="#153B4A" stroke="#368DA6"/>
+    <path d="M26 111 H43 M34 111 V101 M34 111 V121" fill="none" stroke="#53DFE8" stroke-width="2"/>
+    <text x="53" y="115" fill="#A1F0F3" font-family="Arial" font-size="12" font-weight="bold">HIERARCHICAL</text>
+
+    <!-- DBSCAN -->
+    <rect x="14" y="139" width="212" height="39" rx="8" fill="#45351F" stroke="#B88945"/>
+    <g fill="#FFD080">
+      <circle cx="28" cy="152" r="3"/><circle cx="37" cy="152" r="3"/>
+      <circle cx="32" cy="162" r="3"/>
+    </g>
+    <text x="53" y="163" fill="#FFE0A0" font-family="Arial" font-size="13" font-weight="bold">DBSCAN</text>
+
+    <!-- PCA -->
+    <rect x="14" y="187" width="212" height="39" rx="8" fill="#202E51" stroke="#6488D5"/>
+    <path d="M26 216 V197 H44" stroke="#84A9FF" stroke-width="2" fill="none"/>
+    <path d="M30 211 L36 205 L42 200" stroke="#84A9FF" stroke-width="2" fill="none"/>
+    <text x="53" y="211" fill="#BBD0FF" font-family="Arial" font-size="13" font-weight="bold">PCA VISUALIZATION</text>
+  </g>
+</g>
+
+<!-- DATA CONNECTIONS -->
+<g fill="none" stroke="#8A72E5" stroke-width="1.5" stroke-dasharray="5 7" opacity=".7">
+  <path d="M835 240 Q920 200 980 230"/>
+  <path d="M835 350 Q920 400 980 370"/>
+</g>
+<g fill="#54E4EA" filter="url(#glow)">
+  <circle r="4">
+    <animateMotion dur="3s" repeatCount="indefinite" path="M835 240 Q920 200 980 230"/>
+  </circle>
+  <circle r="4">
+    <animateMotion dur="3.5s" repeatCount="indefinite" path="M835 350 Q920 400 980 370"/>
+  </circle>
+</g>
+
+<!-- FOOTER -->
+<path d="M70 540 H1530" stroke="#48517C" opacity=".8"/>
+<g font-family="Arial" font-size="13" fill="#AAB6D5" letter-spacing="1.5">
+  <text x="80" y="570">CUSTOMER SEGMENTATION</text>
+  <circle cx="340" cy="565" r="3" fill="#A77BFF"/>
+  <text x="360" y="570">BEHAVIOUR ANALYSIS</text>
+  <circle cx="590" cy="565" r="3" fill="#42DCE7"/>
+  <text x="610" y="570">UNSUPERVISED LEARNING</text>
+</g>
+
+<!-- ANIMATED CORNER -->
+<circle cx="1500" cy="30" r="4" fill="#A77BFF" filter="url(#glow)">
+  <animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/>
+</circle>
+</svg>
