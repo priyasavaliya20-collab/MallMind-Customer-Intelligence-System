@@ -1,12 +1,8 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:0F766E&height=220&section=header&text=MallMind&fontSize=60&fontColor=ffffff&fontAlignY=36&desc=Customer%20Intelligence%20System&descSize=20&descAlignY=58" width="100%" alt="MallMind banner"/>
 
 # 🛍️ MallMind – Customer Intelligence System — Unsupervised Learning
 
-<img src="images/algorithm_comparison.png" width="100%" alt="K-Means, Hierarchical and DBSCAN comparison"/>
 
-</div>
 
 ---
 
@@ -52,11 +48,7 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 
 ## 🧬 Step 1: Dataset Loading & Exploratory Data Analysis
 
-<div align="center">
-<img src="images/age_distribution.png" width="32%" alt="Age distribution"/>
-<img src="images/income_distribution.png" width="32%" alt="Annual income distribution"/>
-<img src="images/spending_distribution.png" width="32%" alt="Spending score distribution"/>
-</div>
+
 
 ### 1.1 Load & Understand
 
@@ -87,10 +79,7 @@ df['Gender'] = LabelEncoder().fit_transform(df['Gender'])   # Female = 0, Male =
 
 ### 1.4 Pairplot & Correlation Heatmap
 
-<div align="center">
-<img src="images/pairplot.png" width="49%" alt="Pairplot"/>
-<img src="images/correlation_heatmap.png" width="49%" alt="Correlation heatmap"/>
-</div>
+
 
 > 🎯 **Insight:** `Age` and `Spending_Score` have a negative correlation (**-0.33**), while `Annual_Income` and `Spending_Score` have almost no linear correlation (**0.01**). Their scatter plot still shows clear customer groups.
 
@@ -121,10 +110,7 @@ df_2f = df_scaled[['Annual_Income', 'Spending_Score']]
 
 ## 📐 Step 3: K-Means Clustering
 
-<div align="center">
-<img src="images/elbow_method.png" width="49%" alt="Elbow method"/>
-<img src="images/silhouette_score.png" width="49%" alt="Silhouette score"/>
-</div>
+
 
 ### 3.1 Elbow Method
 
@@ -150,9 +136,7 @@ kmeans = KMeans(n_clusters=5, random_state=42, n_init=10)
 df['KMeans_Cluster'] = kmeans.fit_predict(df_2f)
 ```
 
-<div align="center">
-<img src="images/kmeans_clusters.png" width="75%" alt="K-Means clusters with centroids"/>
-</div>
+
 
 ### 3.4 Cluster Profile
 
@@ -170,9 +154,7 @@ df['KMeans_Cluster'] = kmeans.fit_predict(df_2f)
 
 ## 🌳 Step 4: Agglomerative Hierarchical Clustering
 
-<div align="center">
-<img src="images/dendrogram.png" width="100%" alt="Dendrogram with Ward linkage"/>
-</div>
+
 
 ### 4.1 Dendrogram
 
@@ -191,9 +173,7 @@ hier_model = AgglomerativeClustering(n_clusters=5, linkage='ward')
 df['Hier_Cluster'] = hier_model.fit_predict(df_2f)
 ```
 
-<div align="center">
-<img src="images/kmeans_vs_hierarchical.png" width="100%" alt="K-Means vs Hierarchical"/>
-</div>
+
 
 ### 4.3 Cluster Profile
 
@@ -211,10 +191,7 @@ df['Hier_Cluster'] = hier_model.fit_predict(df_2f)
 
 ## 🔵 Step 5: DBSCAN Clustering
 
-<div align="center">
-<img src="images/knn_distance.png" width="49%" alt="4-NN distance plot"/>
-<img src="images/dbscan_clusters.png" width="49%" alt="DBSCAN clusters"/>
-</div>
+
 
 ### 5.1 Parameter Tuning
 
@@ -245,9 +222,7 @@ df['DBSCAN_Cluster'] = dbscan.fit_predict(df_2f)      # -1 = noise
 
 ## 📈 Step 6: Algorithm Comparison
 
-<div align="center">
-<img src="images/algorithm_comparison.png" width="100%" alt="Three algorithm comparison"/>
-</div>
+
 
 | Algorithm | Clusters | Silhouette Score | Noise Points | Needs k in advance |
 |---|---|---|---|---|
@@ -312,10 +287,5 @@ jupyter notebook "MallMind – Customer Intelligence System.ipynb"
 
 ## 🙏 Thank You
 
-<div align="center">
-
 Thank you for exploring this project! ⭐ **Star the repository** if you found it helpful.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:0F766E&height=110&section=footer" width="100%" alt="footer"/>
-
-</div>
