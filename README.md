@@ -28,7 +28,7 @@ The work covers EDA, preprocessing, feature scaling and selection, **K-Means** (
 | 📓 `MallMind – Customer Intelligence System.ipynb` | Main notebook — EDA, preprocessing, clustering, comparison, insights |
 | 🌐 `MallMind – Customer Intelligence System.html` | HTML export of the notebook with all outputs |
 | 📊 `Mall_Customers.csv` | Mall Customers dataset (200 rows × 5 columns) |
-| 🖼️ `images/` | Charts used in this README |
+| 🖼️ `Visulas` | Charts used in this README |
 | 📦 `requirements.txt` | Python dependencies |
 | 📘 `README.md` | Project documentation |
 
